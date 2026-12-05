@@ -1,26 +1,25 @@
-# Kids Practice Hub
-
-Free, MAP-style practice for Grades 2–5. It runs entirely in the browser: no sign-in, no server, and no data collected.
-
-**Live site:** `https://github.com/chrystali2002/kids-practice-3rdgrade/`
-
-## What's inside
-
+Kids Practice Hub
+Free, MAP-style practice for Grades 2–5. It runs in the browser, with no sign-in, no server and no data collected.
+Live site: `https://chrystali2002.github.io/kids-practice-3rdgrade/`
+Layout
 ```
-index.html          ← home page (lists every subject and set)
-reading/            ← reading practice sets
-math/               ← math practice sets (coming soon)
+index.html          home page, builds itself from the folders below
+sets.json           saved list of sets (kept up to date automatically)
+reading/  math/     one folder per subject, one .html file per practice set
+tools/build_sets.py rebuilds sets.json
+.github/workflows/  updates sets.json automatically after each upload
 ```
-
-## Adding a new practice set
-
-1. Put the new `.html` file in `reading/` or `math/`. Use a short lowercase file name with dashes and no spaces, such as `math/grade3-fractions.html`.
-2. Open `index.html` and add one line to the `SUBJECTS` list:
-   ```js
-   { title: "Fractions (10 questions)", file: "math/grade3-fractions.html", level: "Grade 3", about: "Short description." }
+Adding a new set (any subject)
+Make the page with this in its `<head>`:
+```html
+   <meta name="practice-title" content="English Set 1: Vocabulary (10 questions)" />
+   <meta name="practice-level" content="Grade 3" />
+   <meta name="practice-about" content="Words in context and prefixes." />
+   <meta name="practice-order" content="1" />
    ```
-3. Commit the change. The site updates within a minute or two.
-
-To link back to the home page from a new set, use `href="../index.html"`.
-
-*Not affiliated with or endorsed by NWEA.*
+Upload it to `reading/`, `math/`, or a new folder such as `english/` or `science/`.
+Done. The home page lists it within about a minute. A new folder becomes a new section automatically.
+Optional: put a `subject.json` in a new folder to choose its heading and icon:
+`{"title": "English", "icon": "✏️", "order": 3}`
+Without the meta tags, the title comes from the file name.
+Not affiliated with or endorsed by NWEA.
