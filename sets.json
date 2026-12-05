@@ -1,0 +1,146 @@
+{
+ "subjects": [
+  {
+   "folder": "reading",
+   "title": "Reading",
+   "icon": "📖",
+   "order": 1,
+   "sets": [
+    {
+     "file": "reading/challenge-round.html",
+     "title": "Challenge Round (8 questions)",
+     "level": "Grade 3",
+     "about": "Informational text, inference, poetry and prefixes. Fixed order, with a score report.",
+     "order": 1
+    },
+    {
+     "file": "reading/fall-grade3-adaptive.html",
+     "title": "Fall Grade 3 Adaptive (10 questions)",
+     "level": "RIT ~178–206",
+     "about": "Starts at the Fall Grade 3 level and adjusts after each answer.",
+     "order": 2
+    },
+    {
+     "file": "reading/rit199-adaptive.html",
+     "title": "RIT 199+ Adaptive (10 questions)",
+     "level": "RIT ~193–209",
+     "about": "Starts at 199 and steps up or down, with an estimated RIT at the end.",
+     "order": 3
+    }
+   ]
+  },
+  {
+   "folder": "math",
+   "title": "Math",
+   "icon": "➗",
+   "order": 2,
+   "sets": [
+    {
+     "file": "math/grade3-adaptive.html",
+     "title": "Math Set 1 Adaptive (10 questions)",
+     "level": "RIT ~177–207",
+     "about": "Multiplication, division, fractions, time, money, area, perimeter and shapes. Adjusts after each answer.",
+     "order": 1
+    },
+    {
+     "file": "math/set2-adaptive.html",
+     "title": "Math Set 2 Adaptive (10 questions)",
+     "level": "RIT ~177–207",
+     "about": "Clocks, bar graphs, rounding to hundreds, fractions as whole numbers, two-step money problems.",
+     "order": 2
+    },
+    {
+     "file": "math/set3-adaptive.html",
+     "title": "Math Set 3 Adaptive (10 questions)",
+     "level": "RIT ~177–207",
+     "about": "Times tables, sharing equally, fractions on a number line, elapsed time, missing sides.",
+     "order": 3
+    },
+    {
+     "file": "math/set4-adaptive.html",
+     "title": "Math Set 4 Adaptive (10 questions)",
+     "level": "RIT ~177–207",
+     "about": "Arrays, weight and liquid volume, ordering fractions, number patterns, combined areas.",
+     "order": 4
+    },
+    {
+     "file": "math/set5-adaptive.html",
+     "title": "Math Set 5: Multiply, Add & 3-D Shapes (10 questions)",
+     "level": "RIT ~176–207",
+     "about": "Equal groups in jars, ×0 and ×1 facts, adding and subtracting within 1,000, faces, edges and vertices of solids.",
+     "order": 5
+    },
+    {
+     "file": "math/set6-adaptive.html",
+     "title": "Math Set 6: Fall Grade 3 (10 questions)",
+     "level": "RIT ~175–209",
+     "about": "Fall Grade 3 mix: multiplication and division, place value, rounding and fractions, time, area and perimeter, shapes. New numbers and problems every set.",
+     "order": 6
+    },
+    {
+     "file": "math/set7-adaptive.html",
+     "title": "Math Set 7: Fall Grade 3 (10 questions)",
+     "level": "RIT ~175–209",
+     "about": "Fall Grade 3 mix: multiplication and division, place value, rounding and fractions, time, area and perimeter, shapes. New numbers and problems every set.",
+     "order": 7
+    },
+    {
+     "file": "math/set8-adaptive.html",
+     "title": "Math Set 8: Fall Grade 3 (10 questions)",
+     "level": "RIT ~175–209",
+     "about": "Fall Grade 3 mix: multiplication and division, place value, rounding and fractions, time, area and perimeter, shapes. New numbers and problems every set.",
+     "order": 8
+    },
+    {
+     "file": "math/set9-adaptive.html",
+     "title": "Math Set 9: Fall Grade 3 (10 questions)",
+     "level": "RIT ~175–209",
+     "about": "Fall Grade 3 mix: multiplication and division, place value, rounding and fractions, time, area and perimeter, shapes. New numbers and problems every set.",
+     "order": 9
+    },
+    {
+     "file": "math/set10-adaptive.html",
+     "title": "Math Set 10: Fall Grade 3 (10 questions)",
+     "level": "RIT ~175–209",
+     "about": "Fall Grade 3 mix: multiplication and division, place value, rounding and fractions, time, area and perimeter, shapes. New numbers and problems every set.",
+     "order": 10
+    },
+    {
+     "file": "math/set11-adaptive.html",
+     "title": "Math Set 11: Fall Grade 3 (10 questions)",
+     "level": "RIT ~175–209",
+     "about": "Fall Grade 3 mix: multiplication and division, place value, rounding and fractions, time, area and perimeter, shapes. New numbers and problems every set.",
+     "order": 11
+    },
+    {
+     "file": "math/set12-adaptive.html",
+     "title": "Math Set 12: Fall Grade 3 (10 questions)",
+     "level": "RIT ~175–209",
+     "about": "Fall Grade 3 mix: multiplication and division, place value, rounding and fractions, time, area and perimeter, shapes. New numbers and problems every set.",
+     "order": 12
+    },
+    {
+     "file": "math/set13-adaptive.html",
+     "title": "Math Set 13: Fall Grade 3 (10 questions)",
+     "level": "RIT ~175–209",
+     "about": "Fall Grade 3 mix: multiplication and division, place value, rounding and fractions, time, area and perimeter, shapes. New numbers and problems every set.",
+     "order": 13
+    },
+    {
+     "file": "math/set14-adaptive.html",
+     "title": "Math Set 14: Fall Grade 3 (10 questions)",
+     "level": "RIT ~175–209",
+     "about": "Fall Grade 3 mix: multiplication and division, place value, rounding and fractions, time, area and perimeter, shapes. New numbers and problems every set.",
+     "order": 14
+    },
+    {
+     "file": "math/set15-adaptive.html",
+     "title": "Math Set 15: Fall Grade 3 (10 questions)",
+     "level": "RIT ~175–209",
+     "about": "Fall Grade 3 mix: multiplication and division, place value, rounding and fractions, time, area and perimeter, shapes. New numbers and problems every set.",
+     "order": 15
+    }
+   ]
+  }
+ ]
+}
